@@ -1,0 +1,28 @@
+.swiper-button-prev{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+    border-radius: 50%;
+}
+.swiper-button-prev:active{
+    background-color: blue;
+}
+
+.swiper-button-prev::after{
+    color: green ;
+    font-size: 22px;
+}
+
+.swiper-pagination{
+   
+}
+.swiper-pagination-bullet{
+    height: 20px;
+    width: 20px;
+    border-radius: 10px;
+    background-color: orange;
+}
+.swiper-pagination-bullet-active{
+    background-color: blue !important;
+}
+
